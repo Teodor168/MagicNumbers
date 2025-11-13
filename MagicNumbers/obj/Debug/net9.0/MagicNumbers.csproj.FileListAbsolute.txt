@@ -1,0 +1,14 @@
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\bin\Debug\net9.0\MagicNumbers.exe
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\bin\Debug\net9.0\MagicNumbers.deps.json
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\bin\Debug\net9.0\MagicNumbers.runtimeconfig.json
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\bin\Debug\net9.0\MagicNumbers.dll
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\bin\Debug\net9.0\MagicNumbers.pdb
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\MagicNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\MagicNumbers.AssemblyInfoInputs.cache
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\MagicNumbers.AssemblyInfo.cs
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\MagicNumbers.csproj.CoreCompileInputs.cache
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\MagicNumbers.dll
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\refint\MagicNumbers.dll
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\MagicNumbers.pdb
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\MagicNumbers.genruntimeconfig.cache
+C:\Users\1212-3\Documents\Теодор Илиев 11а\MagicNumbers\MagicNumbers\obj\Debug\net9.0\ref\MagicNumbers.dll
